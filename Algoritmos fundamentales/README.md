@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Img/banner.png" alt="Semillero Veritate Software - Algoritmos Fundamentales" width="100%">
+  <img src="../Img/banner.png" width="100%">
 </p>
 
 # Algoritmos Fundamentales
