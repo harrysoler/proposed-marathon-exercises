@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="C:\Users\zanyllect68\Documents\SEMILLERO\proposed-marathon-exercises\Img\banner.png](https://github.com/Zanyllect68/proposed-marathon-exercises/blob/main/Img/banner.png)" alt="Semillero Veritate Software - Algoritmos Fundamentales" width="100%">
+  <img src="Img/banner.png" alt="Semillero Veritate Software - Algoritmos Fundamentales" width="100%">
 </p>
 
 # Algoritmos Fundamentales
