@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="C:\Users\zanyllect68\Documents\SEMILLERO\Img\banner.png" alt="Semillero Veritate Software - Algoritmos Fundamentales" width="100%">
+  <img src="C:\Users\zanyllect68\Documents\SEMILLERO\proposed-marathon-exercises\Img\banner.png" alt="Semillero Veritate Software - Algoritmos Fundamentales" width="100%">
 </p>
+
 # Algoritmos Fundamentales
 
 Este documento explica brevemente algunos **algoritmos y técnicas fundamentales** utilizados en programación competitiva y resolución de problemas.
